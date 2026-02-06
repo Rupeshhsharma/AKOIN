@@ -1,0 +1,7 @@
+streamlit
+langchain
+pandas
+python-dotenv
+openai
+tiktoken
+faiss-cpu
